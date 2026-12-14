@@ -1,5 +1,5 @@
 
-# Hi, I'm Bhagya Diggavi 👋
+# Hi, I'm Bhagya👋
 
 🎓 Computer Science and Engineering Student (2023–2027)  
 💻 Aspiring Full Stack Developer  
